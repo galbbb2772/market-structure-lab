@@ -1,6 +1,6 @@
 {
   "schema": "TASK14-PAPER-PORTFOLIO-V1",
-  "generated_at": "2026-12-16T00:47:28.617990+00:00",
+  "generated_at": "2026-12-16T15:40:40.556355+00:00",
   "research_only": true,
   "diagnostic_only": true,
   "paper_only": true,
@@ -10,9 +10,9 @@
   "study_spec": "research/task14_stage4_portfolio_v1/STUDY_SPEC.md",
   "source": {
     "host": "query1.finance.yahoo.com",
-    "rows": 2512,
+    "rows": 2513,
     "transport": "yahoo_chart_range_10y",
-    "incomplete_current_session_excluded": false,
+    "incomplete_current_session_excluded": true,
     "latest_completed_spy_date": "2026-12-15"
   },
   "upstream_forward_signal_count": 0,
