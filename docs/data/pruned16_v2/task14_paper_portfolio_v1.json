@@ -1,6 +1,6 @@
 {
   "schema": "TASK14-PAPER-PORTFOLIO-V1",
-  "generated_at": "2026-12-22T12:06:31.160406+00:00",
+  "generated_at": "2026-12-23T11:50:39.681830+00:00",
   "research_only": true,
   "diagnostic_only": true,
   "paper_only": true,
@@ -10,7 +10,7 @@
   "study_spec": "research/task14_stage4_portfolio_v1/STUDY_SPEC.md",
   "source": {
     "host": "query1.finance.yahoo.com",
-    "rows": 2512,
+    "rows": 2511,
     "transport": "yahoo_chart_range_10y",
     "incomplete_current_session_excluded": false,
     "latest_completed_spy_date": "2026-12-21"
@@ -37,11 +37,6 @@
         "average_gross_exposure": 0.0,
         "max_gross_exposure": 0.0,
         "equity_curve": [
-          {
-            "date": "2016-12-22",
-            "equity": 100000.0,
-            "gross_exposure": 0.0
-          },
           {
             "date": "2016-12-23",
             "equity": 100000.0,
@@ -12613,11 +12608,6 @@
         "average_gross_exposure": 0.0,
         "max_gross_exposure": 0.0,
         "equity_curve": [
-          {
-            "date": "2016-12-22",
-            "equity": 100000.0,
-            "gross_exposure": 0.0
-          },
           {
             "date": "2016-12-23",
             "equity": 100000.0,
@@ -25192,11 +25182,6 @@
         "max_gross_exposure": 0.0,
         "equity_curve": [
           {
-            "date": "2016-12-22",
-            "equity": 100000.0,
-            "gross_exposure": 0.0
-          },
-          {
             "date": "2016-12-23",
             "equity": 100000.0,
             "gross_exposure": 0.0
@@ -37767,11 +37752,6 @@
         "average_gross_exposure": 0.0,
         "max_gross_exposure": 0.0,
         "equity_curve": [
-          {
-            "date": "2016-12-22",
-            "equity": 100000.0,
-            "gross_exposure": 0.0
-          },
           {
             "date": "2016-12-23",
             "equity": 100000.0,
@@ -50346,11 +50326,6 @@
         "max_gross_exposure": 0.0,
         "equity_curve": [
           {
-            "date": "2016-12-22",
-            "equity": 100000.0,
-            "gross_exposure": 0.0
-          },
-          {
             "date": "2016-12-23",
             "equity": 100000.0,
             "gross_exposure": 0.0
@@ -62921,11 +62896,6 @@
         "average_gross_exposure": 0.0,
         "max_gross_exposure": 0.0,
         "equity_curve": [
-          {
-            "date": "2016-12-22",
-            "equity": 100000.0,
-            "gross_exposure": 0.0
-          },
           {
             "date": "2016-12-23",
             "equity": 100000.0,
@@ -75500,11 +75470,6 @@
         "max_gross_exposure": 0.0,
         "equity_curve": [
           {
-            "date": "2016-12-22",
-            "equity": 100000.0,
-            "gross_exposure": 0.0
-          },
-          {
             "date": "2016-12-23",
             "equity": 100000.0,
             "gross_exposure": 0.0
@@ -88075,11 +88040,6 @@
         "average_gross_exposure": 0.0,
         "max_gross_exposure": 0.0,
         "equity_curve": [
-          {
-            "date": "2016-12-22",
-            "equity": 100000.0,
-            "gross_exposure": 0.0
-          },
           {
             "date": "2016-12-23",
             "equity": 100000.0,
