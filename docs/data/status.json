@@ -1,26 +1,26 @@
 {
   "schema": "STRUCTURE-LAB-STATUS-V1",
-  "generated_at": "2026-12-24T03:31:50.712290+00:00",
+  "generated_at": "2026-12-25T03:15:20.809759+00:00",
   "indices": {
     "^GSPC": {
       "name": "S&P 500",
       "start": "1927-12-30",
-      "end": "2026-12-23",
-      "bars": 24863,
+      "end": "2026-12-24",
+      "bars": 24864,
       "source_status": "refreshed"
     },
     "^IXIC": {
       "name": "Nasdaq Composite",
       "start": "1971-02-05",
-      "end": "2026-12-23",
-      "bars": 14089,
+      "end": "2026-12-24",
+      "bars": 14090,
       "source_status": "refreshed"
     },
     "^DJI": {
       "name": "Dow Jones",
       "start": "1992-01-02",
-      "end": "2026-12-23",
-      "bars": 8807,
+      "end": "2026-12-24",
+      "bars": 8808,
       "source_status": "refreshed"
     }
   },
